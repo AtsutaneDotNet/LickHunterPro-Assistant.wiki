@@ -29,6 +29,7 @@ Just change *control.json* suitable to your need and run *LickHunterAssistant.ex
     },
     "misc": {
         "standalone": "false",
+        "verbose": "false",
         "webHookDelay": "1200",
         "sleep": "15"
     }
@@ -52,3 +53,5 @@ Just change *control.json* suitable to your need and run *LickHunterAssistant.ex
 - To enable auto balance transfer from future to spot after balance reach the limit.
 ### standalone
 - Debug mode to use the assistant without the bot. It just need *control.json* and *settings.json*
+### verbose
+- To enable more info being show in the console.
