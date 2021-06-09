@@ -1,5 +1,3 @@
-# Welcome to the LickHunterPro-Assistant wiki!
-
 # LickHunterPro-Assistant Setup
 Just change *control.json* suitable to your need and run *LickHunterAssistant.exe*
 ```json
