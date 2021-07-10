@@ -7,7 +7,10 @@ Just change *control.json* suitable to your need and run *LickHunterAssistant.ex
         "maxPositions": "5",
         "IsoPercentage": "10",
         "PrimaryProfit": "1.06",
-        "SecondaryProfit": "0.795"
+        "SecondaryProfit": "0.795",
+        "EmergencyExit": "false",
+        "EmergencyTrigger": "25",
+        "EmergencyProfit": "0.5"
     },
     "tradingPairs": {
         "CurrentPairs": "",
@@ -17,15 +20,16 @@ Just change *control.json* suitable to your need and run *LickHunterAssistant.ex
     "tradingAI": {
         "autoPbal": "true",
         "autoMaxPos": "true",
-        "MaxPerPos": "500",
-        "nominalValue": "8",
+        "MaxPerPos": "400",
+        "nominalValue": "6",
         "MaxMin": "false",
         "maxVwap": "8",
         "minVwap": "5"
     },
     "autoTransfer": {
         "status": "false",
-        "limit": "1000"
+        "limit": "1000",
+        "percentage": "10"
     },
     "misc": {
         "standalone": "false",
@@ -45,6 +49,8 @@ Just change *control.json* suitable to your need and run *LickHunterAssistant.ex
 - The default take profit value the bot and assistant will use
 ### SecondaryProfit
 - Take profit value the assistant and the bot will use under isolation mode
+### EmergencyExit
+- Take profit value the assistant and the bot will use when margin is over EmergencyTrigger value
 ### autoPbal & autoMaxPos
 - To enable auto calculate percentBal and maxPositions value base on available balance, nominal value and maximum trade per post
 ### MaxMin
