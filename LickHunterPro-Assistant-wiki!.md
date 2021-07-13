@@ -15,16 +15,17 @@ Just change *control.json* suitable to your need and run *LickHunterAssistant.ex
     "tradingPairs": {
         "CurrentPairs": "",
         "LastUsedPairs": "",
-        "blacklist": "BTC"
+        "blacklist": ""
     },
     "tradingAI": {
         "autoPbal": "true",
         "autoMaxPos": "true",
+        "LickValueType": "mean",
         "MaxPerPos": "400",
         "nominalValue": "6",
         "MaxMin": "false",
         "maxVwap": "8",
-        "minVwap": "5"
+        "minVwap": "4"
     },
     "autoTransfer": {
         "status": "false",
@@ -53,6 +54,8 @@ Just change *control.json* suitable to your need and run *LickHunterAssistant.ex
 - Take profit value the assistant and the bot will use when margin is over EmergencyTrigger value
 ### autoPbal & autoMaxPos
 - To enable auto calculate percentBal and maxPositions value base on available balance, nominal value and maximum trade per post
+### LickValueType
+- Choose between Mean, Median & Mode for lick value. Check real time value from https://liquidation.atsutane.net/research
 ### MaxMin
 - To control the minimum and maximum value of short and long offset receive from https://liquidation.atsutane.net
 ### autoTransfer
