@@ -55,7 +55,7 @@ Just change *control.json* suitable to your need and run *LickHunterAssistant.ex
 ### autoPbal & autoMaxPos
 - To enable auto calculate percentBal and maxPositions value base on available balance, nominal value and maximum trade per post
 ### LickValueType
-- Choose between Mean, Median & Mode for lick value. Check real time value from https://liquidation.atsutane.net/research
+- Choose between Mean, Median & Mode for lick value. Check real time value from https://liquidation.atsutane.net
 ### MaxMin
 - To control the minimum and maximum value of short and long offset receive from https://liquidation.atsutane.net
 ### autoTransfer
