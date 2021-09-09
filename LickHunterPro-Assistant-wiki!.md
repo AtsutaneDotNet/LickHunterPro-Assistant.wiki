@@ -55,6 +55,7 @@ Just change *control.json* suitable to your need and run *LickHunterAssistant.ex
 ### autoPbal & autoMaxPos
 - To enable auto calculate percentBal and maxPositions value base on available balance, nominal value and maximum trade per post
 - To manually control percentBal. You need to set `"autoPbal": "false"` and specify percentBal value inside settings.json
+- Only for Binance Exchange
 ### LickValueType
 - Choose between Mean, Median & Mode for lick value. Check real time value from https://liquidation.atsutane.net
 ### MaxMin
