@@ -33,9 +33,11 @@ Just change *control.json* suitable to your need and run *LickHunterAssistant.ex
         "percentage": "10"
     },
     "misc": {
+        "bot_name": "Assistant",
         "standalone": "false",
         "verbose": "false",
         "webHookDelay": "1200",
+        "botRestart": "0",
         "sleep": "15"
     }
 }
@@ -66,3 +68,7 @@ Just change *control.json* suitable to your need and run *LickHunterAssistant.ex
 - Debug mode to use the assistant without the bot. It just need *control.json* and *settings.json*
 ### verbose
 - To enable more info being show in the console.
+### bot_name
+- Multi bot support. Use to name Websocket and Profit bot process
+### botRestart
+- Schedule restart for LickHunterPro bot. Use 0 to disable it.
