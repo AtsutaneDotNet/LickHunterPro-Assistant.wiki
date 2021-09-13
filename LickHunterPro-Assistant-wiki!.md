@@ -10,9 +10,12 @@ Just change *control.json* suitable to your need and run *LickHunterAssistant.ex
         "SecondaryProfit": "0.795",
         "EmergencyExit": "false",
         "EmergencyTrigger": "25",
-        "EmergencyProfit": "0.5"
+        "EmergencyProfit": "0.5",
+        "OverrideLongOffset": "0",
+        "OverrideShortOffset": "0"
     },
     "tradingPairs": {
+        "whitelist": "",
         "CurrentPairs": "",
         "LastUsedPairs": "",
         "blacklist": ""
@@ -54,6 +57,13 @@ Just change *control.json* suitable to your need and run *LickHunterAssistant.ex
 - Take profit value the assistant and the bot will use under isolation mode
 ### EmergencyExit
 - Take profit value the assistant and the bot will use when margin is over EmergencyTrigger value
+### OverrideLongOffset & OverrideShortOffset
+- Use this to override long & short offset value. While MinMax do the trick this gonna allow more refine control.
+To use it: ```"OverrideLongOffset": "99",``` To disable it: ```"OverrideLongOffset": "0",```
+### whitelist
+- Manualy listed any pair you want to trade
+### blacklist
+- Manualy listed any pairs you don't want to trade
 ### autoPbal & autoMaxPos
 - To enable auto calculate percentBal and maxPositions value base on available balance, nominal value and maximum trade per post
 - To manually control percentBal. You need to set `"autoPbal": "false"` and specify percentBal value inside settings.json
