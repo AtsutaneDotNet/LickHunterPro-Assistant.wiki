@@ -72,7 +72,15 @@ To use it: ```"OverrideLongOffset": "99",``` To disable it: ```"OverrideLongOffs
 - Manualy listed any pairs you don't want to trade
 ### autoPbal & autoMaxPos
 - To enable auto calculate percentBal and maxPositions value base on available balance, nominal value and maximum trade per post
+```
+How to calculate percentBal: nominal value / (balance x leverage) = percentBal
+```
+```
+How to calculate maxPositions: (100 / percentBal) / MaxPerPos = maxPositions
+```
 - To manually control percentBal. You need to set `"autoPbal": "false"` and specify percentBal value inside settings.json
+- To manually control maxPositions . You need to set `"autoMaxPos": "false"` and specify maxPositions value inside control.json
+- By default percentBal above `0.25` will set maxPositions value into `0`. This will make the bot not taking any new order.
 - Only for Binance Exchange
 ### LickValueType
 - Choose between Mean, Median & Mode for lick value. Check real time value from https://liquidation.atsutane.net
@@ -80,6 +88,7 @@ To use it: ```"OverrideLongOffset": "99",``` To disable it: ```"OverrideLongOffs
 - To control the minimum and maximum value of short and long offset receive from https://liquidation.atsutane.net
 ### autoTransfer
 - To enable auto balance transfer from future to spot after balance reach the limit.
+- When the balance exceed the limit value, it will transfer out according to percentage. Transfer done every hours at 00 & 30 minutes when there is no open position.
 ### standalone
 - Debug mode to use the assistant without the bot. It just need *control.json* and *settings.json*
 ### verbose
