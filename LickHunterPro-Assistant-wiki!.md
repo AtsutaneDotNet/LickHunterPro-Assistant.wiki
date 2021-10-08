@@ -73,7 +73,7 @@ To use it: ```"OverrideLongOffset": "99",``` To disable it: ```"OverrideLongOffs
 ### autoPbal & autoMaxPos
 - To enable auto calculate percentBal and maxPositions value base on available balance, nominal value and maximum trade per post
 ```
-How to calculate percentBal: nominal value / (balance x leverage) = percentBal
+How to calculate percentBal: (nominal value / (balance x leverage)) * 100 = percentBal
 ```
 ```
 How to calculate maxPositions: (100 / percentBal) / MaxPerPos = maxPositions
