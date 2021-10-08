@@ -78,7 +78,7 @@ How to calculate percentBal: (nominal value / (balance x leverage)) * 100 = perc
 ```
 How to calculate maxPositions: (100 / percentBal) / MaxPerPos = maxPositions
 ```
->MaxPerPos is in number only. How many trades/buy you predicted for each post. I'm taking the idea from the old LH days where is the rule of thumb is to have at least 250 buys to be safe from rekt. The idea is like this... Let's said u have 0.01 pbal... That give u 10000 number of buy before max margin (this not include DCA calc). Let's said u plan to only have 4 open position at one time. That will give MaxPerPos 2500 value. (10000/4=2500)
+>MaxPerPos is in number only. How many trades/buy you predicted for each post. I'm taking the idea from the old LH days where is the rule of thumb is to have at least 250 buys to be safe from rekt. The idea is like this... Let's said u have 0.01 percentBal... That give u 10000 number of buy before max margin (this not include DCA calc). Let's said u plan to only have 4 open position at one time. That will give MaxPerPos 2500 value. (10000/4=2500)
 - To manually control percentBal. You need to set `"autoPbal": "false"` and specify percentBal value inside settings.json
 - To manually control maxPositions . You need to set `"autoMaxPos": "false"` and specify maxPositions value inside control.json
 - By default percentBal above `0.25` will set maxPositions value into `0`. This will make the bot not taking any new order.
