@@ -72,6 +72,7 @@ To use it: ```"OverrideLongOffset": "99",``` To disable it: ```"OverrideLongOffs
 - Manualy listed any pairs you don't want to trade
 ### autoPbal & autoMaxPos
 - To enable auto calculate percentBal and maxPositions value base on available balance, nominal value and maximum trade per post
+- nominalValue is there to auto calculate percentBal. Binance has a $5 minimal value order, so your percentbal after leverage should be above that or similar.
 ```
 How to calculate percentBal: (nominal value / (balance x leverage)) * 100 = percentBal
 ```
