@@ -30,6 +30,7 @@ Just change *control.json* suitable to your need and run *LickHunterAssistant.ex
         "autoPbal": "true",
         "autoMaxPos": "true",
         "LickValueType": "mean",
+        "IsoLickValue": "median",
         "MaxPerPos": "400",
         "nominalValue": "6",
         "MaxMin": "false",
@@ -45,7 +46,6 @@ Just change *control.json* suitable to your need and run *LickHunterAssistant.ex
         "bot_name": "Assistant",
         "standalone": "false",
         "verbose": "false",
-        "webHookDelay": "1200",
         "botRestart": "0",
         "sleep": "15"
     }
@@ -86,6 +86,8 @@ How to calculate maxPositions: (100 / percentBal) / MaxPerPos = maxPositions
 - Only for Binance Exchange
 ### LickValueType
 - Choose between Mean, Median & Mode for lick value. Check real time value from https://liquidation.atsutane.net
+### IsoLickValue
+- Choose between Mean, Median & Mode for lick value when in Isolation Mode. Check real time value from https://liquidation.atsutane.net
 ### MaxMin
 - To control the minimum and maximum value of short and long offset receive from https://liquidation.atsutane.net
 > MaxMin option is to overwrite offset value from website by defining the Min value and max value. By setting it to true, the offset value cannot go below the min and above the max. For example if offset for BTC is long 3 short 5 and min is set to 4 and max to 8. The script will write on the coin JSON as long 4 and short 5.
