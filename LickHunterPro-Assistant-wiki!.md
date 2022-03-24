@@ -9,16 +9,20 @@ Just change *control.json* suitable to your need and run *LickHunterAssistant.ex
 ```json
 {
     "tradingSettings": {
-        "maxPairs": "100",
-        "maxPositions": "5",
+        "maxPairs": "300",
+        "maxPositions": "2",
         "IsoPercentage": "10",
-        "PrimaryProfit": "1.06",
-        "SecondaryProfit": "0.795",
-        "EmergencyExit": "false",
-        "EmergencyTrigger": "25",
-        "EmergencyProfit": "0.5",
+        "PrimaryProfit": "0.8",
+        "SecondaryProfit": "0.6",
+        "EmergencyExit": "true",
+        "EmergencyTrigger": "20",
+        "EmergencyProfit": "0.4",
         "OverrideLongOffset": "0",
-        "OverrideShortOffset": "0"
+        "OverrideShortOffset": "0",
+        "24hprice_limit": "21",
+        "funding_limit": "0.1",
+        "AutoIsolatedAndLevChange": "true",
+        "margin_type": "ISOLATED"
     },
     "tradingPairs": {
         "whitelist": "",
@@ -29,18 +33,17 @@ Just change *control.json* suitable to your need and run *LickHunterAssistant.ex
     "tradingAI": {
         "autoPbal": "true",
         "autoMaxPos": "true",
-        "LickValueType": "mean",
-        "IsoLickValue": "median",
-        "MaxPerPos": "400",
+        "LickValueType": "safe",
         "nominalValue": "6",
         "MaxMin": "false",
-        "maxVwap": "8",
-        "minVwap": "4"
+        "maxVwap": "12",
+        "minVwap": "8"
     },
     "autoTransfer": {
-        "status": "false",
-        "limit": "1000",
-        "percentage": "10"
+        "status": "true",
+        "limit": "10000",
+        "increase_limit": "true",
+        "percentage": "1"
     },
     "misc": {
         "bot_name": "Assistant",
@@ -66,34 +69,28 @@ Just change *control.json* suitable to your need and run *LickHunterAssistant.ex
 ### OverrideLongOffset & OverrideShortOffset
 - Use this to override long & short offset value. While MinMax do the trick this gonna allow more refine control.
 To use it: ```"OverrideLongOffset": "99",``` To disable it: ```"OverrideLongOffset": "0",```
+### 24hprice & funding limit
+- Remove any coin that match or over this value. Value is in percent
 ### whitelist
 - Manualy listed any pair you want to trade
 ### blacklist
 - Manualy listed any pairs you don't want to trade
 ### autoPbal & autoMaxPos
-- To enable auto calculate percentBal and maxPositions value base on available balance, nominal value and maximum trade per post
+- To enable auto calculate percentBal and maxPositions value base on available balance and nominal value
 - nominalValue is there to auto calculate percentBal. Binance has a $5 minimal value order, so your percentbal after leverage should be above that or similar.
-```
-How to calculate percentBal: (nominal value / (balance x leverage)) * 100 = percentBal
-```
-```
-How to calculate maxPositions: (100 / percentBal) / MaxPerPos = maxPositions
-```
->MaxPerPos is in number only. How many trades/buy you predicted for each post. I'm taking the idea from the old LH days where is the rule of thumb is to have at least 250 buys to be safe from rekt. The idea is like this... Let's said u have 0.01 percentBal... That give u 10000 number of buy before max margin (this not include DCA calc). Let's said u plan to only have 4 open position at one time. That will give MaxPerPos 2500 value. (10000/4=2500)
 - To manually control percentBal. You need to set `"autoPbal": "false"` and specify percentBal value inside settings.json
 - To manually control maxPositions . You need to set `"autoMaxPos": "false"` and specify maxPositions value inside control.json
-- By default percentBal above `0.25` will set maxPositions value into `0`. This will make the bot not taking any new order.
 - Only for Binance Exchange
 ### LickValueType
 - Choose between Mean, Median & Mode for lick value. Check real time value from https://liquidation.atsutane.net
-### IsoLickValue
-- Choose between Mean, Median & Mode for lick value when in Isolation Mode. Check real time value from https://liquidation.atsutane.net
+- 6 types of lick value to choose: mean, median, mode, safe, moderate, aggressive
 ### MaxMin
 - To control the minimum and maximum value of short and long offset receive from https://liquidation.atsutane.net
 > MaxMin option is to overwrite offset value from website by defining the Min value and max value. By setting it to true, the offset value cannot go below the min and above the max. For example if offset for BTC is long 3 short 5 and min is set to 4 and max to 8. The script will write on the coin JSON as long 4 and short 5.
 ### autoTransfer
 - To enable auto balance transfer from future to spot after balance reach the limit.
 - When the balance exceed the limit value, it will transfer out according to percentage. Transfer done every hours at 00 & 30 minutes when there is no open position.
+- When `increase_limit` set to `true`, it will auto increase the limit value by percentage everytime transfer is made.
 ### standalone
 - Debug mode to use the assistant without the bot. It just need *control.json* and *settings.json*
 ### verbose
