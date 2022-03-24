@@ -1,4 +1,4 @@
-> ### Trading futures is very high risk and involves a risk of loss. Please consider carefully if such trading is appropriate for you. Past performance is not indicative of future results. Software and data on this page are for research purposes only and do not constitute investment recommendations or advice. Do your own research!
+> **Trading futures is very high risk and involves a risk of loss. Please consider carefully if such trading is appropriate for you. Past performance is not indicative of future results. Software and data on this page are for research purposes only and do not constitute investment recommendations or advice. Do your own research!**
 
 ## LickHunterPro-Assistant Setup
 Download the latest version from *https://github.com/AtsutaneDotNet/LickHunterPro-Assistant/releases*. Extract and put it inside LHP folders
