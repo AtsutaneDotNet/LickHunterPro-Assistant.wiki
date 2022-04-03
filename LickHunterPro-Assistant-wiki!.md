@@ -21,6 +21,7 @@ Just change *control.json* suitable to your need and run *LickHunterAssistant.ex
         "OverrideShortOffset": "0",
         "24hprice_limit": "21",
         "funding_limit": "0.1",
+        "aging": "21",
         "AutoIsolatedAndLevChange": "true",
         "margin_type": "ISOLATED"
     },
@@ -71,6 +72,8 @@ Just change *control.json* suitable to your need and run *LickHunterAssistant.ex
 To use it: ```"OverrideLongOffset": "99",``` To disable it: ```"OverrideLongOffset": "0",```
 ### 24hprice & funding limit
 - Remove any coin that match or over this value. Value is in percent
+### aging
+- Remove any recently add coin that below this value. Value in days
 ### whitelist
 - Manualy listed any pair you want to trade
 ### blacklist
