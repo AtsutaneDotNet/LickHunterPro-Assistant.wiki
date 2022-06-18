@@ -34,7 +34,7 @@ Just change *control.json* suitable to your need and run *LickHunterAssistant.ex
     "tradingAI": {
         "autoPbal": "true",
         "autoMaxPos": "true",
-        "LickValueType": "safe",
+        "LickValueType": "mean",
         "nominalValue": "6",
         "MaxMin": "false",
         "maxVwap": "12",
@@ -48,6 +48,7 @@ Just change *control.json* suitable to your need and run *LickHunterAssistant.ex
     },
     "misc": {
         "bot_name": "Assistant",
+        "webhookStatusDelay": "900",
         "standalone": "false",
         "verbose": "false",
         "botRestart": "0",
@@ -86,7 +87,7 @@ To use it: ```"OverrideLongOffset": "99",``` To disable it: ```"OverrideLongOffs
 - Only for Binance Exchange
 ### LickValueType
 - Choose between Mean, Median & Mode for lick value. Check real time value from https://liquidation.atsutane.net
-- 6 types of lick value to choose: mean, median, mode, safe, moderate, aggressive
+- 3 types of lick value to choose: mean, median & mode
 ### MaxMin
 - To control the minimum and maximum value of short and long offset receive from https://liquidation.atsutane.net
 > MaxMin option is to overwrite offset value from website by defining the Min value and max value. By setting it to true, the offset value cannot go below the min and above the max. For example if offset for BTC is long 3 short 5 and min is set to 4 and max to 8. The script will write on the coin JSON as long 4 and short 5.
