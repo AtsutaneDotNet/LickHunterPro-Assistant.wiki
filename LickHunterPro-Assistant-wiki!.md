@@ -86,10 +86,10 @@ To use it: ```"OverrideLongOffset": "99",``` To disable it: ```"OverrideLongOffs
 - To manually control maxPositions . You need to set `"autoMaxPos": "false"` and specify maxPositions value inside control.json
 - Only for Binance Exchange
 ### LickValueType
-- Choose between Mean, Median & Mode for lick value. Check real time value from https://liquidation.atsutane.net
+- Choose between Mean, Median & Mode for lick value. Check real time value from https://liquidation.report
 - 3 types of lick value to choose: mean, median & mode
 ### MaxMin
-- To control the minimum and maximum value of short and long offset receive from https://liquidation.atsutane.net
+- To control the minimum and maximum value of short and long offset receive from https://liquidation.report
 > MaxMin option is to overwrite offset value from website by defining the Min value and max value. By setting it to true, the offset value cannot go below the min and above the max. For example if offset for BTC is long 3 short 5 and min is set to 4 and max to 8. The script will write on the coin JSON as long 4 and short 5.
 ### autoTransfer
 - To enable auto balance transfer from future to spot after balance reach the limit.
